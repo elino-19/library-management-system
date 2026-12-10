@@ -1,5 +1,11 @@
 # Library Management System
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![SQLite](https://img.shields.io/badge/Database-SQLite-blue)
+![Tests](https://img.shields.io/badge/Tests-42-brightgreen)
+![CI](https://github.com/elino-19/library-management-system/actions/workflows/tests.yml/badge.svg)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 A modular, command-line Library Management System built using Python and SQLite. The application manages library inventory, member registrations, borrowing and returning operations, overdue fines, and statistical reporting.
 
 Originally developed as an academic project during my Access to HE Diploma in Digital Technologies and Computer Science, the application was subsequently enhanced to improve reliability, maintainability, database integrity, and software testing.
